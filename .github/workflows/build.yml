@@ -54,6 +54,8 @@ jobs:
           go-version-file: desktop/go.mod
           cache-dependency-path: desktop/go.sum
       - run: go vet ./... && go test ./...
+      - name: Embed the app icon
+        run: go run github.com/tc-hib/go-winres@v0.3.3 simply --icon ../docs/logo.png --manifest none --arch amd64,arm64
       - name: Build
         run: |
           v="${{ needs.version.outputs.version }}"
@@ -88,7 +90,8 @@ jobs:
             GOARCH=$arch CGO_ENABLED=1 go build -trimpath -ldflags "-s -w -X main.version=$v" -o "ai-quota-meter-$arch" .
           done
           app="dist/AI Quota Meter.app"
-          mkdir -p "$app/Contents/MacOS"
+          mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
+          cp packaging/macos/AppIcon.icns "$app/Contents/Resources/"
           lipo -create -output "$app/Contents/MacOS/ai-quota-meter" ai-quota-meter-amd64 ai-quota-meter-arm64
           sed "s/__VERSION__/$v/g" packaging/macos/Info.plist > "$app/Contents/Info.plist"
           codesign --force --deep --sign - "$app"

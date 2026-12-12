@@ -6,6 +6,7 @@
   <key>CFBundleDisplayName</key><string>AI Quota Meter</string>
   <key>CFBundleIdentifier</key><string>io.github.srabon444.ai-quota-meter</string>
   <key>CFBundleExecutable</key><string>ai-quota-meter</string>
+  <key>CFBundleIconFile</key><string>AppIcon</string>
   <key>CFBundlePackageType</key><string>APPL</string>
   <key>CFBundleShortVersionString</key><string>__VERSION__</string>
   <key>CFBundleVersion</key><string>__VERSION__</string>
