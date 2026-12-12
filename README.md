@@ -1,3 +1,5 @@
+<img src="docs/logo.png" width="96" alt="AI Quota Meter logo">
+
 # AI Quota Meter
 
 See how much of your Claude Code plan you have used, for every account you are logged into, without opening a terminal.
