@@ -21,7 +21,7 @@ Available as a GNOME Shell extension (Linux) and as a menu bar / system tray app
 GNOME Shell 46 to 49. Install it from [extensions.gnome.org](https://extensions.gnome.org/extension/11808/), or download `ai-quota-meter-gnome-v….zip` from [Releases](https://github.com/Srabon444/ai-quota-meter/releases) and run:
 
 ```bash
-gnome-extensions install --force ai-quota-meter-gnome-v1.1.0.zip
+gnome-extensions install --force ai-quota-meter-gnome-v1.1.1.zip
 ```
 
 `--force` replaces an older copy, so the same command also updates it.
@@ -97,7 +97,7 @@ go build -o ai-quota-meter .
 ./ai-quota-meter -check   # fetch every account once and print it
 ```
 
-Every push builds all three versions in GitHub Actions. Pushing a tag such as `v1.1.0` (matching `VERSION`) publishes them as a release.
+Every push builds all three versions in GitHub Actions. Pushing a tag such as `v1.1.1` (matching `VERSION`) publishes them as a release.
 
 ## Notes
 
