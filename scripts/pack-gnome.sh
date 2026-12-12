@@ -8,7 +8,7 @@ stage="$(mktemp -d)"
 trap 'rm -rf "$stage"' EXIT
 
 cd "$root/gnome"
-cp -r metadata.json extension.js prefs.js stylesheet.css lib icons "$stage/"
+cp -r metadata.json extension.js indicator.js prefs.js stylesheet.css lib icons "$stage/"
 mkdir "$stage/schemas"
 cp schemas/*.gschema.xml "$stage/schemas/"
 # version-name is the user-visible version; EGO sets "version" itself.

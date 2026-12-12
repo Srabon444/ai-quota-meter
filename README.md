@@ -7,10 +7,10 @@ See how much of your Claude Code plan you have used, for every account you are l
 ![AI Quota Meter in the GNOME top panel](docs/screenshot.png)
 
 - Shows the 5-hour and weekly limits, with bars, percentages and when each one resets.
-- Shows per-model weekly limits too (for example a weekly Fable limit) when your plan has them.
+- On macOS and Windows, also shows per-model weekly limits (for example a weekly Fable limit) when your plan has them.
 - Works with several accounts at once (for example `~/.claude` for work and `~/.claude-personal` for home).
 - Remembers the last values, so they show up right after you log in, even offline.
-- Codex (ChatGPT) accounts are supported experimentally.
+- On macOS and Windows, Codex (ChatGPT) accounts are supported experimentally.
 
 Available as a GNOME Shell extension (Linux) and as a menu bar / system tray app (macOS, Windows).
 
@@ -21,7 +21,7 @@ Available as a GNOME Shell extension (Linux) and as a menu bar / system tray app
 GNOME Shell 46 to 49. Install it from [extensions.gnome.org](https://extensions.gnome.org/extension/11808/), or download `ai-quota-meter-gnome-v….zip` from [Releases](https://github.com/Srabon444/ai-quota-meter/releases) and run:
 
 ```bash
-gnome-extensions install --force ai-quota-meter-gnome-v1.1.1.zip
+gnome-extensions install --force ai-quota-meter-gnome-v1.2.0.zip
 ```
 
 `--force` replaces an older copy, so the same command also updates it.
@@ -47,7 +47,7 @@ To start it with Windows, press `Win + R`, type `shell:startup`, and put a short
 
 ## Use
 
-You need to be logged in to Claude Code (`claude`) at least once. Every folder in your home directory that holds a login is picked up automatically, whatever its name. If you use `CLAUDE_CONFIG_DIR` or `CODEX_HOME`, those are found too.
+You need to be logged in to Claude Code (`claude`) at least once. Every folder in your home directory that holds a login is picked up automatically, whatever its name. On macOS and Windows, `CLAUDE_CONFIG_DIR` and `CODEX_HOME` are found too; on GNOME, add such a folder in Settings.
 
 **GNOME:** click the meter in the top panel to see each account. Open **Settings** from the menu to:
 
@@ -55,8 +55,7 @@ You need to be logged in to Claude Code (`claude`) at least once. Every folder i
 - hide an account, or keep it out of the panel,
 - add a folder that was not found automatically,
 - choose bar, text or both, and which limit the panel shows,
-- show reset times as a countdown, a clock time or both, in 12- or 24-hour format (follows the system clock by default),
-- pick a light or dark menu, or follow the system,
+- show reset times as a countdown, a clock time or both (the clock follows the system's 12- or 24-hour setting),
 - set warning levels (bars turn yellow at 70% and red at 90% by default), notifications and a proxy.
 
 **macOS / Windows:** one click opens a menu with every account and its limits, reset times and status. Light and dark mode follow the system; **Theme** in the menu switches to Light or Dark. **Open settings file** opens `config.json`:
@@ -97,7 +96,7 @@ go build -o ai-quota-meter .
 ./ai-quota-meter -check   # fetch every account once and print it
 ```
 
-Every push builds all three versions in GitHub Actions. Pushing a tag such as `v1.1.1` (matching `VERSION`) publishes them as a release.
+Every push builds all three versions in GitHub Actions. Pushing a tag such as `v1.2.0` (matching `VERSION`) publishes them as a release.
 
 ## Notes
 
