@@ -1,6 +1,27 @@
-<img src="docs/logo.png" width="96" alt="AI Quota Meter logo">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/logo-dark.svg">
+    <img src="assets/brand/logo-light.svg" alt="AI Quota Meter" width="465">
+  </picture>
+</p>
 
-# AI Quota Meter
+<p align="center"><b>Your Claude Code plan usage, live in the GNOME top panel, macOS menu bar and Windows tray.</b></p>
+
+<p align="center">
+  <a href="https://github.com/Srabon444/ai-quota-meter/actions/workflows/build.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/Srabon444/ai-quota-meter/build.yml?branch=release&style=flat-square&label=CI"></a>
+  <a href="https://github.com/Srabon444/ai-quota-meter/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/Srabon444/ai-quota-meter?style=flat-square&label=release"></a>
+  <a href="https://extensions.gnome.org/extension/11808/ai-quota-meter/"><img alt="GNOME Shell extension" src="https://img.shields.io/badge/GNOME%20Shell-extension-4A86CF?style=flat-square&logo=gnome&logoColor=white"></a>
+  <img alt="also on macOS | Windows" src="https://img.shields.io/badge/also%20on-macOS%20%7C%20Windows-f59e0b?style=flat-square">
+  <a href="LICENSE"><img alt="license GPL-2.0" src="https://img.shields.io/badge/license-GPL--2.0-7a4a02?style=flat-square"></a>
+</p>
+
+<p align="center">
+  <a href="https://extensions.gnome.org/extension/11808/ai-quota-meter/">GNOME Extensions</a> ·
+  <a href="#install">Install</a> ·
+  <a href="#use">Use</a> ·
+  <a href="#privacy">Privacy</a> ·
+  <a href="#build-from-source">Build from source</a>
+</p>
 
 See how much of your Claude Code plan you have used, for every account you are logged into, without opening a terminal.
 
